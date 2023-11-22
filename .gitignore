@@ -30,7 +30,6 @@ build/
 .classpath
 .project
 .settings/
-.vscode/
 
 # Flutter repo-specific
 /bin/cache/
@@ -128,3 +127,5 @@ app.*.symbols
 !/dev/ci/**/Gemfile.lock
 
 .fvm
+config.bat
+node_modules
